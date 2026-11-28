@@ -1,35 +1,48 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Поздравление с 8 Марта</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffd6e7">
+  <title>Для тебя 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="container">
-    <div class="content">
-      <h1 id="message">Нажми на кнопку👇</h1>
-      <button class="beautiful-button" onclick="changeGif()">🌷</button>
-      <div id="gif1" class="gif">
-        <div class="tenor-gif-embed" data-postid="26313390" data-share-method="host" data-aspect-ratio="1.50943" data-width="100%"><a href="https://tenor.com/view/bugcat-capoo-capoo-cat-ooh-psychic-gif-26313390">Bugcat Capoo Sticker</a>from <a href="https://tenor.com/search/bugcat-stickers">Bugcat Stickers</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
-      </div>
-      <div id="gif2" class="gif" style="display: none;">
-        <div class="tenor-gif-embed" data-postid="26565798" data-share-method="host" data-aspect-ratio="1.0356" data-width="100%"><a href="https://tenor.com/view/capoo-bugcat-cute-love-hug-gif-26565798">Capoo Bugcat GIF</a>from <a href="https://tenor.com/search/capoo-gifs">Capoo GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
-      </div>
-      <div id="gif3" class="gif" style="display: none;">
-        <div class="tenor-gif-embed" data-postid="24993802" data-share-method="host" data-aspect-ratio="1.18081" data-width="100%"><a href="https://tenor.com/view/tkthao219-capoo-cat-gif-24993802">Tkthao219 Capoo Sticker</a>from <a href="https://tenor.com/search/tkthao219-stickers">Tkthao219 Stickers</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+  <div class="sky" aria-hidden="true"></div>
+
+  <main class="card">
+    <div class="dots" aria-hidden="true">
+      <span class="dot is-on"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
     </div>
-      <div id="gif4" class="gif" style="display: none;">
-        <div class="tenor-gif-embed" data-postid="25910740" data-share-method="host" data-aspect-ratio="1.23552" data-width="100%"><a href="https://tenor.com/view/bug-cat-capoo-kiss-gif-25910740">Bug Cat Sticker</a>from <a href="https://tenor.com/search/bug-stickers">Bug Stickers</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+
+    <h1 id="message" class="message">Нажми на кнопку&nbsp;👇</h1>
+    <p id="sub" class="sub">У меня для тебя кое-что есть</p>
+
+    <div class="stage">
+      <div class="gif is-shown" style="--ar: 1.50943">
+        <div class="tenor-gif-embed" data-postid="26313390" data-share-method="host" data-aspect-ratio="1.50943" data-width="100%"><a href="https://tenor.com/view/bugcat-capoo-capoo-cat-ooh-psychic-gif-26313390">Bugcat Capoo Sticker</a></div>
       </div>
-      <div>
-        <div id="gif5" class="gif" style="display: none;">
-            <div class="tenor-gif-embed" data-postid="18906284" data-share-method="host" data-aspect-ratio="0.665625" data-width="100%"><a href="https://tenor.com/view/capoo-love-gif-18906284">Capoo Love Sticker</a>from <a href="https://tenor.com/search/capoo+love-stickers">Capoo Love Stickers</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
-        </div>
+      <div class="gif" style="--ar: 1.0356">
+        <div class="tenor-gif-embed" data-postid="26565798" data-share-method="host" data-aspect-ratio="1.0356" data-width="100%"><a href="https://tenor.com/view/capoo-bugcat-cute-love-hug-gif-26565798">Capoo Bugcat GIF</a></div>
+      </div>
+      <div class="gif" style="--ar: 1.18081">
+        <div class="tenor-gif-embed" data-postid="24993802" data-share-method="host" data-aspect-ratio="1.18081" data-width="100%"><a href="https://tenor.com/view/tkthao219-capoo-cat-gif-24993802">Tkthao219 Capoo Sticker</a></div>
+      </div>
+      <div class="gif" style="--ar: 1.23552">
+        <div class="tenor-gif-embed" data-postid="25910740" data-share-method="host" data-aspect-ratio="1.23552" data-width="100%"><a href="https://tenor.com/view/bug-cat-capoo-kiss-gif-25910740">Bug Cat Sticker</a></div>
+      </div>
+      <div class="gif" style="--ar: 0.665625">
+        <div class="tenor-gif-embed" data-postid="18906284" data-share-method="host" data-aspect-ratio="0.665625" data-width="100%"><a href="https://tenor.com/view/capoo-love-gif-18906284">Capoo Love Sticker</a></div>
       </div>
     </div>
-  </div>
+
+    <button id="btn" class="btn" type="button" aria-label="Дальше">🌷</button>
+  </main>
+
+  <script async src="https://tenor.com/embed.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
