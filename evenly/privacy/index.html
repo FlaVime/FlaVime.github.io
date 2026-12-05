@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evenly Volume: privacy policy</title>
+<meta name="description" content="Evenly Volume collects no data and has no internet access.">
+<style>
+  :root { --bg: #F5F6F9; --card: #FFFFFF; --ink: #1B2030; --dim: #5B6273; --line: #E2E5EC; --accent: #3A4A7A; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #15171D; --card: #1E2129; --ink: #E9ECF3; --dim: #A1A8B8; --line: #2C303A; --accent: #8FA2E0; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
+  .icon { width: 44px; height: 44px; border-radius: 11px; background: #2F3A56; display: grid; place-items: center; flex: none; }
+  .icon svg { width: 26px; height: 26px; fill: none; stroke: #fff; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+  h1 { font-size: 26px; line-height: 1.2; margin: 0; }
+  .sub { color: var(--dim); font-size: 14px; }
+  nav { display: flex; gap: 8px; margin-bottom: 24px; }
+  nav a { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 14px; padding: 6px 12px; border-radius: 8px; background: var(--card); border: 1px solid var(--line); }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 8px 24px 16px; margin-bottom: 20px; }
+  h2 { font-size: 18px; margin: 20px 0 4px; }
+  h3 { font-size: 15px; margin: 18px 0 2px; }
+  p, li { color: var(--ink); }
+  ul { padding-left: 20px; }
+  code { font: 14px Consolas, monospace; background: var(--bg); padding: 1px 5px; border-radius: 4px; }
+  a { color: var(--accent); }
+  footer { color: var(--dim); font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12c2-5 4-5 6 0s4 5 6 0 4-5 6 0"/></svg></div>
+    <div><h1>Evenly Volume</h1><div class="sub">Privacy policy · updated 5 December 2026</div></div>
+  </header>
+  <nav aria-label="Language"><a href="#en" lang="en">English</a><a href="#ru" lang="ru">Русский</a><a href="#uk" lang="uk">Українська</a></nav>
+
+  <section id="en" lang="en">
+    <h2>Evenly collects nothing</h2>
+    <p>Evenly Volume (Evenly) does not collect, store or send any personal data. It has no internet access of its own, no analytics, no crash reporting and no ads.</p>
+    <h3>What stays on your PC</h3>
+    <p>Evenly keeps two small files in its own folder on your computer:</p>
+    <ul>
+      <li><code>settings.json</code>: your choices, such as the volume ceiling, group volumes, language, and the order of groups and apps;</li>
+      <li><code>volumes.json</code>: the volume each app had before Evenly turned it down, stored by program file name, so Evenly can give it back.</li>
+    </ul>
+    <p>These files never leave your computer. Uninstalling Evenly removes them.</p>
+    <h3>Sound</h3>
+    <p>Evenly reads how loud each app is through Windows and moves the app volume sliders in the Windows mixer. Your audio does not pass through Evenly and is never recorded or saved.</p>
+    <h3>Updates</h3>
+    <p>Updates come from Microsoft Store. Store's own update checks follow the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>.</p>
+    <h3>Contact</h3>
+    <p>Questions about this policy: <a href="https://github.com/FlaVime/FlaVime.github.io/issues">open an issue on GitHub</a>.</p>
+  </section>
+
+  <section id="ru" lang="ru">
+    <h2>Evenly ничего не собирает</h2>
+    <p>Evenly Volume (Evenly) не собирает, не хранит и не отправляет никаких личных данных. У программы нет своего выхода в интернет, нет аналитики, отчётов о сбоях и рекламы.</p>
+    <h3>Что остаётся на компьютере</h3>
+    <p>Evenly хранит в своей папке на компьютере два небольших файла:</p>
+    <ul>
+      <li><code>settings.json</code>: ваши настройки, например граница громкости, громкость групп, язык, порядок групп и приложений;</li>
+      <li><code>volumes.json</code>: какая громкость была у приложения до того, как Evenly её убавил, по имени файла программы, чтобы вернуть её обратно.</li>
+    </ul>
+    <p>Эти файлы не покидают компьютер. При удалении Evenly они удаляются.</p>
+    <h3>Звук</h3>
+    <p>Evenly узнаёт через Windows, насколько громко звучит каждое приложение, и двигает ползунки в микшере громкости Windows. Звук через Evenly не проходит, не записывается и не сохраняется.</p>
+    <h3>Обновления</h3>
+    <p>Обновления приходят из Microsoft Store. Его проверки обновлений подчиняются <a href="https://privacy.microsoft.com/ru-ru/privacystatement">заявлению о конфиденциальности Microsoft</a>.</p>
+    <h3>Связь</h3>
+    <p>Вопросы об этой политике: <a href="https://github.com/FlaVime/FlaVime.github.io/issues">создайте issue на GitHub</a>.</p>
+  </section>
+
+  <section id="uk" lang="uk">
+    <h2>Evenly нічого не збирає</h2>
+    <p>Evenly Volume (Evenly) не збирає, не зберігає й не надсилає жодних особистих даних. Програма не має власного доступу до інтернету, аналітики, звітів про збої та реклами.</p>
+    <h3>Що лишається на комп'ютері</h3>
+    <p>Evenly зберігає у своїй теці на комп'ютері два невеликі файли:</p>
+    <ul>
+      <li><code>settings.json</code>: ваші налаштування, наприклад межа гучності, гучність груп, мова, порядок груп і застосунків;</li>
+      <li><code>volumes.json</code>: яка гучність була в застосунку до того, як Evenly її зменшив, за ім'ям файлу програми, щоб повернути її назад.</li>
+    </ul>
+    <p>Ці файли не залишають комп'ютер. Під час видалення Evenly вони видаляються.</p>
+    <h3>Звук</h3>
+    <p>Evenly дізнається через Windows, наскільки гучно звучить кожен застосунок, і рухає повзунки в мікшері гучності Windows. Звук через Evenly не проходить, не записується й не зберігається.</p>
+    <h3>Оновлення</h3>
+    <p>Оновлення надходять із Microsoft Store. Його перевірки оновлень підпорядковуються <a href="https://privacy.microsoft.com/uk-ua/privacystatement">заяві про конфіденційність Microsoft</a>.</p>
+    <h3>Зв'язок</h3>
+    <p>Питання щодо цієї політики: <a href="https://github.com/FlaVime/FlaVime.github.io/issues">створіть issue на GitHub</a>.</p>
+  </section>
+
+  <footer>© 2026 FlaVime</footer>
+</main>
+</body>
+</html>
